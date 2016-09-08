@@ -2,6 +2,6 @@ ES6/ES7-ready [Atom](https://atom.io/) snippets for React, React Router and Redu
 
 ###TOC
 
-- [React snippets](../React-Snippets)
-- [React Router snippets](../Router-Snippets)
-- [Redux snippets](../Redux-Snippets)
+- [React snippets](React-Snippets)
+- [React Router snippets](Router-Snippets)
+- [Redux snippets](Redux-Snippets)
